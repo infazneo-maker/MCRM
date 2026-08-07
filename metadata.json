@@ -1,0 +1,6 @@
+{
+  "name": "Mystical Rose Transportation CRM",
+  "description": "Student Transportation CRM for Mystical Rose English College - managing students, routes, attendance, payments, vehicle expenses, SMS/WhatsApp reminders, Excel import/export, PDF receipts, and offline local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
